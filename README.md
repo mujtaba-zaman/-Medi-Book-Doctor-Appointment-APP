@@ -4,10 +4,6 @@ MediBook is an educational Android/mobile app prototype built as a Mobile Applic
 
 > **Project status:** Course prototype. The screens and basic Firebase flows are implemented, but this repository is not a production healthcare system. Do not use it to store real patient or medical data without a security, privacy, and clinical review.
 
-## CV summary
-
-Built MediBook, an Expo/React Native appointment-booking app prototype with patient, doctor, and admin flows, Firebase email/password authentication, and real-time Firestore profiles and appointment records. Implemented doctor browsing, appointment requests and status updates, with separate role-based screens.
-
 ## Features implemented
 
 ### Patient
