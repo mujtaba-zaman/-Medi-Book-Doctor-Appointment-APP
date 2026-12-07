@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary": "#505f76",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#dae1ff",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2d3133",
+              "surface-container-low": "#f2f4f6",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "primary-container": "#156aff",
+              "on-primary-fixed-variant": "#003fa4",
+              "on-background": "#191c1e",
+              "on-secondary-container": "#54647a",
+              "surface": "#f7f9fb",
+              "secondary-container": "#d0e1fb",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary": "#ffffff",
+              "background": "#f7f9fb",
+              "on-surface": "#191c1e",
+              "outline": "#717786",
+              "tertiary-container": "#c64f00",
+              "on-primary-fixed": "#001849",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#ffb695",
+              "secondary-fixed": "#d3e4fe",
+              "inverse-primary": "#b3c5ff",
+              "surface-variant": "#e0e3e5",
+              "outline-variant": "#c1c6d7",
+              "on-tertiary-fixed": "#351000",
+              "on-primary-container": "#fefcff",
+              "error": "#ba1a1a",
+              "tertiary": "#9e3d00",
+              "on-secondary-fixed": "#0b1c30",
+              "tertiary-fixed": "#ffdbcc",
+              "surface-container": "#eceef0",
+              "surface-container-high": "#e6e8ea",
+              "on-tertiary": "#ffffff",
+              "on-error": "#ffffff",
+              "primary": "#0052d1",
+              "on-surface-variant": "#414754",
+              "on-secondary-fixed-variant": "#38485d",
+              "surface-dim": "#d8dadc",
+              "primary-fixed-dim": "#b3c5ff",
+              "surface-bright": "#f7f9fb",
+              "inverse-on-surface": "#eff1f3",
+              "surface-tint": "#0054d6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-border { border: none !important; }
+        .tonal-shift { background-color: rgba(247, 249, 251, 0.8); }
+        body { -webkit-tap-highlight-color: transparent; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl shadow-sm shadow-blue-500/5">
+<div class="flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-3">
+<img alt="MediBook Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhdHEgAVPk1hGDi_0W_MGT31TLIJq_-L0AqmO9aX9Z9fx-EnkF4ypFI-5tJwZhVq6N7v2C8_Bq7d2MaFYw1oxHS35nNPzbGFfdrqvdHYklv-xu5WbNUKMaN_zobo4I5-P8Dv-JhxEInTAJojyNQrslIL1CketzJP0WfLle8NkyBB1wykwlP0ShB_EiL4KbX9GTBsSa_-QTxGOJmKPs4zjHXWAfaIi4HoFkWQZbpHkMcTHzlJKvLGcy634wKdtFTB6AUs-uzkEDMzQ"/>
+</div>
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto space-y-12">
+<!-- Search Section -->
+<section class="space-y-6">
+<div class="space-y-2">
+<h2 class="text-3xl font-headline font-extrabold tracking-tight text-on-surface">Find your specialist</h2>
+<p class="text-on-surface-variant font-medium">Search among 2,000+ certified medical professionals.</p>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/20 rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary transition-all duration-300" placeholder="Search doctors, clinics, or specialties..." type="text"/>
+</div>
+</section>
+<!-- Categories (Bento Grid Style) -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="p-4 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/5 hover:bg-primary-fixed transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="favorite">favorite</span>
+<p class="font-headline font-bold text-sm tracking-tight">Cardiology</p>
+</div>
+<div class="p-4 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/5 hover:bg-primary-fixed transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="psychology">psychology</span>
+<p class="font-headline font-bold text-sm tracking-tight">Neurology</p>
+</div>
+<div class="p-4 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/5 hover:bg-primary-fixed transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="child_care">child_care</span>
+<p class="font-headline font-bold text-sm tracking-tight">Pediatrics</p>
+</div>
+<div class="p-4 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/5 hover:bg-primary-fixed transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="visibility">visibility</span>
+<p class="font-headline font-bold text-sm tracking-tight">Ophthalmology</p>
+</div>
+</section>
+<!-- Doctor Cards List -->
+<section class="space-y-8">
+<div class="flex justify-between items-end">
+<h3 class="text-xl font-headline font-bold tracking-tight text-on-surface">Top Rated Doctors</h3>
+<button class="text-sm font-label font-semibold text-primary hover:underline">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Dr. Ahmed Khan -->
+<article class="bg-surface-container-lowest p-5 rounded-xl shadow-sm border border-outline-variant/5 flex items-center justify-between hover:scale-[1.01] transition-transform duration-300">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden">
+<img alt="Dr. Ahmed Khan" class="w-full h-full object-cover" data-alt="Portrait of a professional male doctor in a white coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoOkWwyH2RMTpokca_p7IOuA43B_9S4VF3s47zgr9eqaIxnLQ5NYaUjeyur7w2l_elbM8s26QjUOx2WCq5vWzZDKxfB0Y5d9mjDqMaeaSX769LSzNk-PimBJ1rwJrdPoFjU4cUONe9UZ-XWWtK4VOTfnQW7TLsVgTZTxgRUyRQ2kuVn4T0-i4iE4vVOSmn-oAD6BaH7_8BITqFIXuPC7s7Oa1NI4JqbgIjrQTn5cIS203G_voqfJYEecy-zEzionpNznQpob0vrTE"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-lg">Dr. Ahmed Khan</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="medical_services">medical_services</span>
+<span class="text-sm font-medium">Cardiologist</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.9</span>
+<span class="text-xs text-outline font-medium">(120 Reviews)</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label font-semibold py-2.5 px-6 rounded-lg active:scale-95 transition-all">
+                    Book
+                </button>
+</article>
+<!-- Dr. Sarah Jenkins -->
+<article class="bg-surface-container-lowest p-5 rounded-xl shadow-sm border border-outline-variant/5 flex items-center justify-between hover:scale-[1.01] transition-transform duration-300">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden">
+<img alt="Dr. Sarah Jenkins" class="w-full h-full object-cover" data-alt="Portrait of a professional female doctor in a white coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1k7L00XdTHBaUTfWRUpKB_zN9JM1DKObCq38tnc1pE4dtwubkkNzazoFEQ_qk_GRErCdX0Hg27iIDt_aVDXpHFk4MZ28Y_3wuwMYRQKAsYf7AXJZSEt2K3OZfsSx_4bE5INQY_HfAEOgt8tUbjI64CGsQRfZYtZt-4vikjDykb5W8SmTgc4iPJoZ3UwmoQYyMQr3TuUtp2OgrlXdodj2JgE3aO_SO5m7LxMZTpj0kc9Gg2xnpJmz7aMJbYYPyidvyLrLAWQ0XBU0"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-lg">Dr. Sarah Jenkins</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="psychology">psychology</span>
+<span class="text-sm font-medium">Neurologist</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.8</span>
+<span class="text-xs text-outline font-medium">(85 Reviews)</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label font-semibold py-2.5 px-6 rounded-lg active:scale-95 transition-all">
+                    Book
+                </button>
+</article>
+<!-- Dr. Michael Chen -->
+<article class="bg-surface-container-lowest p-5 rounded-xl shadow-sm border border-outline-variant/5 flex items-center justify-between hover:scale-[1.01] transition-transform duration-300">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-xl bg-surface-container overflow-hidden">
+<img alt="Dr. Michael Chen" class="w-full h-full object-cover" data-alt="Portrait of a smiling male specialist doctor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCHBnqPBDuKkFPXMl0ya2ejYRB7edJGp4QQeRTxd8NuW8d34oxJisyAr5TN8jNrhNRjvS19XGYWfIHTfuBCB4CMSDsrTHOlWjNGbfckOTz8cNbGGFIOU2Y5JgKqsiOC_rwUmyOUl58gNIBFinMPB1YaGXf1OVy0Hr5bFaN_ZLRLtpBU63Q1XdCAKZp6cV6g1Y_JI7jPYEO83jYhFthmFr46XZe_uQvUX3tpfLtVTxGz0HhhGNxVTKj1RAVz56E0uExBuDC0hWZZh8"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-lg">Dr. Michael Chen</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="child_care">child_care</span>
+<span class="text-sm font-medium">Pediatrician</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">5.0</span>
+<span class="text-xs text-outline font-medium">(210 Reviews)</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label font-semibold py-2.5 px-6 rounded-lg active:scale-95 transition-all">
+                    Book
+                </button>
+</article>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#FFFFFF] border-t border-outline-variant/10">
+<div class="flex justify-around items-center h-20 px-4">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center text-primary active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-inter text-[11px] font-bold uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Appointments -->
+<a class="flex flex-col items-center justify-center text-outline transition-colors hover:text-primary active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="calendar_today">calendar_today</span>
+<span class="font-inter text-[11px] font-bold uppercase tracking-wider mt-1">Appointments</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-outline transition-colors hover:text-primary active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+<span class="font-inter text-[11px] font-bold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

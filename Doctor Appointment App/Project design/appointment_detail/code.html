@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Appointment Detail - MediBook</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdbcc",
+              "tertiary": "#9e3d00",
+              "surface-container": "#eceef0",
+              "outline-variant": "#c1c6d7",
+              "on-tertiary-fixed": "#351000",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "inverse-primary": "#b3c5ff",
+              "secondary-fixed": "#d3e4fe",
+              "on-surface": "#191c1e",
+              "on-secondary": "#ffffff",
+              "inverse-surface": "#2d3133",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#414754",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#38485d",
+              "secondary-container": "#d0e1fb",
+              "tertiary-container": "#c64f00",
+              "on-primary-container": "#fefcff",
+              "surface-container-low": "#f2f4f6",
+              "error": "#ba1a1a",
+              "on-secondary-container": "#54647a",
+              "surface-tint": "#0054d6",
+              "secondary": "#505f76",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "primary": "#0052d1",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-container": "#156aff",
+              "on-secondary-fixed": "#0b1c30",
+              "primary-fixed-dim": "#b3c5ff",
+              "tertiary-fixed-dim": "#ffb695",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-error-container": "#93000a",
+              "outline": "#717786",
+              "surface-dim": "#d8dadc",
+              "on-primary-fixed-variant": "#003fa4",
+              "inverse-on-surface": "#eff1f3",
+              "on-tertiary-container": "#fffbff",
+              "surface": "#f7f9fb",
+              "surface-container-high": "#e6e8ea",
+              "on-background": "#191c1e",
+              "primary-fixed": "#dae1ff",
+              "surface-variant": "#e0e3e5",
+              "background": "#f7f9fb",
+              "on-primary-fixed": "#001849"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #f7f9fb;
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#f7f9fb] dark:bg-slate-900 z-50">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#0052d1] dark:text-blue-400" data-icon="medical_services">medical_services</span>
+<h1 class="font-['Manrope'] font-bold text-xl tracking-tight text-[#0052d1] dark:text-blue-400">MediBook</h1>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 pt-8 pb-32">
+<!-- Page Header -->
+<div class="mb-10">
+<span class="font-label text-sm font-semibold text-primary tracking-widest uppercase mb-2 block">Request Details</span>
+<h2 class="font-headline text-3xl font-extrabold text-on-surface tracking-tight">Appointment Request</h2>
+</div>
+<!-- Bento Layout for Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Patient Primary Card -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-full p-8 shadow-[0_8px_30px_rgb(0,0,0,0.02)] border border-outline-variant/10 flex items-center gap-6">
+<div class="w-20 h-20 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a male patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuYbXCpOjlrSl-J2AelDpfNPSmaYhnRpdf5-1z0PB_6iFtWTK3YDWtCKC8NN-5vEOPiGXrni74tv6IR5ysJEKIG8oTZygg3y5eVOQREmrKSO3e0rkGR8Hc0SGrQvBx0jsb7nB0cEITSlKG3_HvtujyilyV7AspPpUnI-FGdH6GGPVvYmA9KsK5OUq0DvoWqJ_Fwjfp56mtb73EtU8o4bE-2oiFeSl5IHgPF1_7cS0iT-iTHPHmNcYAdWTnWnpgMWtfVnUefgmOi-I"/>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Ali Raza</h3>
+<p class="font-body text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="id_card">id_card</span>
+                        Patient ID: #MB-2024-91
+                    </p>
+</div>
+</div>
+<!-- Date Card -->
+<div class="bg-surface-container-low rounded-full p-8 transition-all hover:bg-surface-container-lowest">
+<div class="flex items-start justify-between mb-4">
+<div class="p-3 bg-primary-fixed rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</div>
+</div>
+<p class="font-label text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Proposed Date</p>
+<h4 class="font-headline text-xl font-bold text-on-surface">Oct 15, 2024</h4>
+</div>
+<!-- Time Card -->
+<div class="bg-surface-container-low rounded-full p-8 transition-all hover:bg-surface-container-lowest">
+<div class="flex items-start justify-between mb-4">
+<div class="p-3 bg-secondary-fixed rounded-full text-secondary">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+</div>
+<p class="font-label text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Time Slot</p>
+<h4 class="font-headline text-xl font-bold text-on-surface">10:30 AM</h4>
+</div>
+<!-- Consultation Type Card -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-full p-8 shadow-[0_8px_30px_rgb(0,0,0,0.02)] border border-outline-variant/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-tertiary-fixed rounded-full text-tertiary">
+<span class="material-symbols-outlined" data-icon="medical_information">medical_information</span>
+</div>
+<div>
+<p class="font-label text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Consultation Type</p>
+<h4 class="font-headline text-xl font-bold text-on-surface">In Clinic</h4>
+</div>
+</div>
+<div class="hidden sm:block">
+<span class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-semibold text-sm">Priority: Normal</span>
+</div>
+</div>
+</div>
+<!-- Additional Notes (Content Expansion) -->
+<div class="md:col-span-2 bg-surface-container-low/50 rounded-full p-8">
+<p class="font-label text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-3">Reason for Visit</p>
+<p class="font-body text-on-surface leading-relaxed italic">"Follow-up for regular checkup and blood pressure monitoring. Last session was three weeks ago."</p>
+</div>
+</div>
+</main>
+<!-- Fixed Action Footer -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface-container-lowest/80 backdrop-blur-xl px-6 py-8 flex flex-col items-center shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-[32px] z-40">
+<div class="max-w-2xl w-full flex gap-4">
+<button class="flex-1 py-4 bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-bold rounded-full transition-all active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+                Reject
+            </button>
+<button class="flex-[2] py-4 bg-primary hover:bg-primary-container text-on-primary font-bold rounded-full transition-all active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+                Accept Appointment
+            </button>
+</div>
+</footer>
+</body></html>

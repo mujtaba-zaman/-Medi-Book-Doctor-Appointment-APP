@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MediBook - Patient Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary": "#505f76",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#dae1ff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-low": "#f2f4f6",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "primary-container": "#156aff",
+                        "on-primary-fixed-variant": "#003fa4",
+                        "on-background": "#191c1e",
+                        "on-secondary-container": "#54647a",
+                        "surface": "#f7f9fb",
+                        "secondary-container": "#d0e1fb",
+                        "on-tertiary-container": "#fffbff",
+                        "on-secondary": "#ffffff",
+                        "background": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "outline": "#717786",
+                        "tertiary-container": "#c64f00",
+                        "on-primary-fixed": "#001849",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "secondary-fixed": "#d3e4fe",
+                        "inverse-primary": "#b3c5ff",
+                        "surface-variant": "#e0e3e5",
+                        "outline-variant": "#c1c6d7",
+                        "on-tertiary-fixed": "#351000",
+                        "on-primary-container": "#fefcff",
+                        "error": "#ba1a1a",
+                        "tertiary": "#9e3d00",
+                        "on-secondary-fixed": "#0b1c30",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-container": "#eceef0",
+                        "surface-container-high": "#e6e8ea",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary": "#0052d1",
+                        "on-surface-variant": "#414754",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface-dim": "#d8dadc",
+                        "primary-fixed-dim": "#b3c5ff",
+                        "surface-bright": "#f7f9fb",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-tint": "#0054d6"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl shadow-sm shadow-blue-500/5 flex justify-between items-center px-6 h-16">
+<div class="flex items-center gap-3">
+<img alt="MediBook Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhdHEgAVPk1hGDi_0W_MGT31TLIJq_-L0AqmO9aX9Z9fx-EnkF4ypFI-5tJwZhVq6N7v2C8_Bq7d2MaFYw1oxHS35nNPzbGFfdrqvdHYklv-xu5WbNUKMaN_zobo4I5-P8Dv-JhxEInTAJojyNQrslIL1CketzJP0WfLle8NkyBB1wykwlP0ShB_EiL4KbX9GTBsSa_-QTxGOJmKPs4zjHXWAfaIi4HoFkWQZbpHkMcTHzlJKvLGcy634wKdtFTB6AUs-uzkEDMzQ"/>
+<span class="font-headline font-extrabold tracking-tighter text-blue-600 text-xl">MediBook</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-gray-400 dark:text-gray-500 hover:opacity-80 transition-opacity active:scale-95 duration-200">notifications</button>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-lg mx-auto min-h-screen">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center mb-8">
+<!-- Simple Avatar Placeholder -->
+<div class="mb-6">
+<div class="w-32 h-32 rounded-full border-4 border-surface-container-lowest shadow-[0_4px_20px_0_rgba(0,82,209,0.08)] overflow-hidden bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[80px] text-on-surface-variant/30" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</div>
+</div>
+<!-- Patient Identity -->
+<div class="text-center">
+<h1 class="font-headline text-3xl font-bold text-on-surface tracking-tight mb-1">Ali Raza</h1>
+<p class="text-on-surface-variant font-medium">ali.raza@gmail.com</p>
+</div>
+</section><section class="space-y-4 mb-8">
+<!-- Medical Information Card -->
+<div class="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-sm border border-surface-container-high">
+<h2 class="font-headline text-sm font-bold text-primary uppercase tracking-wider mb-4">Medical Information</h2>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">cake</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-tight">Age</p>
+<p class="font-semibold text-on-surface">28 Years</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-tight">Number</p>
+<p class="font-semibold text-on-surface">0336-2198-016</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">bloodtype</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-tight">Blood Type</p>
+<p class="font-semibold text-on-surface">A+ positive</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Emergency Contact Card -->
+<div class="bg-white dark:bg-gray-800 rounded-xl p-5 shadow-sm border border-surface-container-high">
+<h2 class="font-headline text-sm font-bold text-error uppercase tracking-wider mb-4">Emergency Contact</h2>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-error text-[20px]">contact_emergency</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-tight">Emergency Number</p>
+<p class="font-semibold text-on-surface">0331-2845-867</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Buttons Section -->
+<div class="space-y-3">
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-headline font-bold flex items-center justify-center gap-2 hover:bg-primary-container transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined">edit</span>
+                Edit Profile
+            </button>
+<button class="w-full h-14 bg-surface-container-low text-on-surface-variant rounded-xl font-headline font-bold flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined">logout</span>
+                Logout
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl shadow-[0_-4px_20px_0_rgba(0,82,209,0.04)] flex justify-around items-center h-20 px-4">
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-5 py-1 hover:text-blue-500 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 px-5 py-1 hover:text-blue-500 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider mt-1">Appointments</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full px-5 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

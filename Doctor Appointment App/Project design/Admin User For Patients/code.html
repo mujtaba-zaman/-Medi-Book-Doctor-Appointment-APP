@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clinical Sanctuary - Users Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-on-surface": "#eff1f3",
+            "inverse-primary": "#b3c5ff",
+            "on-primary-fixed-variant": "#003fa4",
+            "on-background": "#191c1e",
+            "surface-dim": "#d8dadc",
+            "tertiary": "#9e3d00",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "surface-container-high": "#e6e8ea",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#414754",
+            "tertiary-container": "#c64f00",
+            "on-secondary-container": "#54647a",
+            "surface-variant": "#e0e3e5",
+            "outline": "#717786",
+            "secondary": "#505f76",
+            "secondary-fixed-dim": "#b7c8e1",
+            "surface-container-low": "#f2f4f6",
+            "secondary-container": "#d0e1fb",
+            "on-error-container": "#93000a",
+            "primary-container": "#156aff",
+            "surface": "#f7f9fb",
+            "background": "#f7f9fb",
+            "surface-container": "#eceef0",
+            "on-primary-fixed": "#001849",
+            "primary-fixed": "#dae1ff",
+            "on-secondary-fixed": "#0b1c30",
+            "on-error": "#ffffff",
+            "primary-fixed-dim": "#b3c5ff",
+            "inverse-surface": "#2d3133",
+            "tertiary-fixed-dim": "#ffb695",
+            "on-surface": "#191c1e",
+            "on-secondary-fixed-variant": "#38485d",
+            "on-primary-container": "#fefcff",
+            "surface-bright": "#f7f9fb",
+            "on-tertiary-fixed": "#351000",
+            "primary": "#0052d1",
+            "outline-variant": "#c1c6d7",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#7c2e00",
+            "on-primary": "#ffffff",
+            "surface-tint": "#0054d6",
+            "on-tertiary-container": "#fffbff",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#d3e4fe",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed": "#ffdbcc"
+          },
+          fontFamily: {
+            "headline": ["Manrope", "sans-serif"],
+            "body": ["Inter", "sans-serif"],
+            "label": ["Inter", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f7f9fb;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .font-headline {
+      font-family: 'Manrope', sans-serif;
+    }
+    /* Thin, subtle, gray scrollbar */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #e0e3e5;
+      border-radius: 10px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #c1c6d7;
+    }
+    .custom-scrollbar {
+      scrollbar-width: thin;
+      scrollbar-color: #e0e3e5 transparent;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top AppBar Navigation (Web) -->
+<header class="hidden md:flex items-center justify-between px-12 py-6 bg-surface-container-lowest sticky top-0 z-40 border-b border-outline-variant/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="medical_services">medical_services</span>
+<h1 class="font-headline font-extrabold text-xl tracking-tight text-primary">Sanctuary Admin</h1>
+</div>
+<nav class="flex gap-8 items-center">
+<a class="font-label text-on-surface-variant hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="font-label text-primary font-semibold" href="#">Users</a>
+<a class="font-label text-on-surface-variant hover:text-primary transition-colors" href="#">Profile</a>
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img alt="Admin Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASDH7hVCW7bNmZ3RlNiajEO0WUDIdduEndDeCQUmTFjDztBZRo7IWVyMoaF5BkX6kgD6tQTNiufePyjxfa_xuKP9HykeAZQ-w1FFtcss7qY1HD5_QoDdZEmUuiAdECQSoV9H4bQqPKJhA-Ykds5I10pVlnfVBJ1qRBfL2tFqzpq3w98cbxhVnFyvNyqaTcC9v68IUhyMVpE2Uu-3wHJluz5BwYL6yUmMX4I2yAY0GyVdat_XriL9wsnTTcsLwPjIvdK__B1FtwccI"/>
+</div>
+</nav>
+</header>
+<!-- Content Canvas -->
+<main class="flex-grow max-w-7xl w-full mx-auto px-6 md:px-12 pt-8 flex flex-col min-h-0">
+<!-- Header & Primary Action (Fixed) -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 flex-shrink-0">
+<div>
+<h2 class="font-headline font-bold text-4xl text-on-surface tracking-tight mb-2">User Directory</h2>
+<p class="font-body text-on-surface-variant text-lg">Manage clinic staff and patient records.</p>
+</div>
+<button class="flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-semibold hover:bg-primary-container transition-all shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+<span>Add Doctor</span>
+</button>
+</div>
+<!-- Tabs Navigation (Fixed) -->
+<div class="flex items-center justify-between mb-4 flex-shrink-0">
+<div class="flex gap-1 p-1 bg-surface-container-low rounded-xl w-fit">
+<button class="px-8 py-2.5 rounded-lg font-medium transition-all text-on-surface-variant hover:text-on-surface">
+          Doctors
+        </button>
+<button class="px-8 py-2.5 rounded-lg font-semibold transition-all bg-surface-container-lowest text-primary shadow-sm">
+          Patients
+        </button>
+</div>
+</div>
+<!-- Search Bar (Fixed) -->
+<div class="relative mb-6 flex-shrink-0">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-3 pl-12 pr-4 text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-primary/20 transition-all font-body" placeholder="Search users..." type="text"/>
+</div>
+<!-- Scrollable Content Area -->
+<div class="flex-grow overflow-y-auto custom-scrollbar pb-24 md:pb-8">
+<div class="space-y-4 pr-1">
+<!-- Patient Item 1 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Ali Raza</h3>
+<p class="font-body text-sm text-on-surface-variant">ali.raza@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 2 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Sara Khan</h3>
+<p class="font-body text-sm text-on-surface-variant">sara.khan@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 3 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Usman Ali</h3>
+<p class="font-body text-sm text-on-surface-variant">usman.ali@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 4 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Areeba Fatima</h3>
+<p class="font-body text-sm text-on-surface-variant">areeba.fatima@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 5 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Hassan Raza</h3>
+<p class="font-body text-sm text-on-surface-variant">hassan.raza@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 6 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Zainab Sheikh</h3>
+<p class="font-body text-sm text-on-surface-variant">zainab.sheikh@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 7 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Bilal Ahmed</h3>
+<p class="font-body text-sm text-on-surface-variant">bilal.ahmed@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Patient Item 8 -->
+<div class="group flex items-center justify-between p-6 bg-surface-container-lowest rounded-xl transition-all hover:bg-white border border-transparent hover:border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary text-3xl">person</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Hina Tariq</h3>
+<p class="font-body text-sm text-on-surface-variant">hina.tariq@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-error hover:bg-error-container/20 rounded-lg transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Shared BottomNavBar Component -->
+<nav class="fixed bottom-0 left-0 right-0 flex justify-around items-center px-6 py-4 max-w-lg mx-auto mb-4 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,123,255,0.08)] z-50 md:hidden">
+<!-- Inactive: Dashboard -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity active:scale-95 transition-transform duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-['Manrope'] antialiased tracking-tight">Dashboard</span>
+</a>
+<!-- Active: Users -->
+<a class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-200 rounded-full px-5 py-1.5 transition-all duration-300 active:scale-95 transition-transform duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="text-[10px] font-['Manrope'] antialiased tracking-tight font-bold">Users</span>
+</a>
+<!-- Inactive: Profile -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity active:scale-95 transition-transform duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="person">person</span>
+<span class="text-[10px] font-['Manrope'] antialiased tracking-tight">Profile</span>
+</a>
+</nav>
+</body></html>

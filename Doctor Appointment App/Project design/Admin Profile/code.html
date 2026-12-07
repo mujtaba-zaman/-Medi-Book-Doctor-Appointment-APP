@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Profile - Clinical Sanctuary</title>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Fonts: Manrope & Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#eff1f3",
+                        "inverse-primary": "#b3c5ff",
+                        "on-primary-fixed-variant": "#003fa4",
+                        "on-background": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "tertiary": "#9e3d00",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-container-high": "#e6e8ea",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#414754",
+                        "tertiary-container": "#c64f00",
+                        "on-secondary-container": "#54647a",
+                        "surface-variant": "#e0e3e5",
+                        "outline": "#717786",
+                        "secondary": "#505f76",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-container": "#d0e1fb",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#156aff",
+                        "surface": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "surface-container": "#eceef0",
+                        "on-primary-fixed": "#001849",
+                        "primary-fixed": "#dae1ff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#b3c5ff",
+                        "inverse-surface": "#2d3133",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-surface": "#191c1e",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-primary-container": "#fefcff",
+                        "surface-bright": "#f7f9fb",
+                        "on-tertiary-fixed": "#351000",
+                        "primary": "#0052d1",
+                        "outline-variant": "#c1c6d7",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#0054d6",
+                        "on-tertiary-container": "#fffbff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdbcc"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem",
+                        "round-four": "1rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .headline-font {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Bar / Navigation Branding -->
+<header class="pt-12 px-12 pb-6 max-w-4xl mx-auto flex justify-between items-center">
+<div>
+<h1 class="headline-font text-headline-lg font-extrabold tracking-tight text-on-surface" style="">Account</h1>
+<p class="text-on-surface-variant font-medium text-label-md" style="">MediBook Admin Portal</p>
+</div>
+<div class="h-12 w-auto flex items-center justify-center"><img alt="MediBook Logo" class="h-10 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhdHEgAVPk1hGDi_0W_MGT31TLIJq_-L0AqmO9aX9Z9fx-EnkF4ypFI-5tJwZhVq6N7v2C8_Bq7d2MaFYw1oxHS35nNPzbGFfdrqvdHYklv-xu5WbNUKMaN_zobo4I5-P8Dv-JhxEInTAJojyNQrslIL1CketzJP0WfLle8NkyBB1wykwlP0ShB_EiL4KbX9GTBsSa_-QTxGOJmKPs4zjHXWAfaIi4HoFkWQZbpHkMcTHzlJKvLGcy634wKdtFTB6AUs-uzkEDMzQ"/></div>
+</header>
+<main class="px-12 max-w-4xl mx-auto space-y-12">
+<!-- Profile Identity Card -->
+<section class="bg-surface-container-lowest rounded-round-four p-10 flex flex-col items-center text-center">
+<div class="relative mb-4">
+<div class="w-32 h-32 rounded-full bg-primary/10 flex items-center justify-center border-2 border-primary/20">
+<span class="material-symbols-outlined text-primary text-6xl" data-icon="person" style="">person</span>
+</div>
+</div>
+<button class="mb-8 px-4 py-1.5 bg-surface-container-low hover:bg-surface-container-high text-primary font-bold text-xs rounded-full transition-colors flex items-center gap-2" style="">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera" style="">photo_camera</span>
+                Upload Photo
+            </button>
+<h2 class="headline-font text-2xl font-extrabold text-on-surface mb-1" style="">Minhal Zehra</h2>
+<p class="text-on-surface-variant font-medium mb-8" style="">minhal.zehra@gmail.com</p>
+<div class="grid grid-cols-2 gap-4 w-full max-w-md">
+<div class="bg-surface-container-low p-4 rounded-round-four">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1" style="">Role</p>
+<p class="text-on-surface font-semibold" style="">Admin</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-round-four"><p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1">Age</p><p class="text-on-surface font-semibold">23</p></div>
+</div>
+</section>
+<!-- Profile Settings Links -->
+<section class="space-y-4">
+<h3 class="headline-font text-lg font-bold text-on-surface px-2" style="">Settings &amp; Privacy</h3>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-round-four group" style="">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="security" style="">security</span>
+<span class="font-semibold text-on-surface" style="">Password &amp; Security</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right" style="">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-5 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-round-four group" style="">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="notifications" style="">notifications</span>
+<span class="font-semibold text-on-surface" style="">Notification Preferences</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right" style="">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Actions -->
+<section class="space-y-3">
+<button class="w-full flex items-center justify-center gap-3 py-5 bg-primary text-on-primary font-bold rounded-round-four shadow-sm active:scale-[0.98] transition-all" style="">
+<span class="material-symbols-outlined" data-icon="edit" style="">edit</span>
+                Edit Profile
+            </button>
+<button class="w-full flex items-center justify-center gap-3 py-5 bg-surface-container-lowest text-error font-bold rounded-round-four border-2 border-error/10 hover:border-error/20 active:scale-[0.98] transition-all" style="">
+<span class="material-symbols-outlined" data-icon="logout" style="">logout</span>
+                Logout
+            </button>
+</section>
+</main>
+<!-- BottomNavBar Implementation -->
+<nav class="fixed bottom-0 left-0 right-0 flex justify-around items-center px-6 py-4 max-w-lg mx-auto mb-4 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,123,255,0.04)] z-50 font-['Manrope'] antialiased tracking-tight">
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full px-4 py-1 active:scale-95 transition-transform duration-150 ease-out" href="#" style="">
+<span class="material-symbols-outlined text-[24px]" data-icon="dashboard" style="">dashboard</span>
+<span class="text-[10px] mt-1 font-bold" style="">Dashboard</span>
+</a>
+<!-- Users -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full px-4 py-1 active:scale-95 transition-transform duration-150 ease-out" href="#" style="">
+<span class="material-symbols-outlined text-[24px]" data-icon="group" style="">group</span>
+<span class="text-[10px] mt-1 font-bold" style="">Users</span>
+</a>
+<!-- Profile (Active State) -->
+<a class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-200 rounded-full px-5 py-1.5 transition-all duration-300 active:scale-95 transition-transform duration-150 ease-out" href="#" style="">
+<span class="material-symbols-outlined text-[24px]" data-icon="person" style='font-variation-settings: "FILL" 1;'>person</span>
+<span class="text-[10px] mt-1 font-bold" style="">Profile</span>
+</a>
+</nav>
+</body></html>

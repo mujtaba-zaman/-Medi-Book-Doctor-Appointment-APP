@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MediBook",
+    "slug": "medibook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "379d7922-3d6f-4208-8c54-dd9ed85a6144"
+      },
+      "firebase": {
+        "apiKey": "",
+        "authDomain": "",
+        "projectId": "",
+        "storageBucket": "",
+        "messagingSenderId": "",
+        "appId": "",
+        "measurementId": ""
+      },
+      "supabase": {
+        "url": "",
+        "anonKey": ""
+      }
+    },
+    "android": {
+      "package": "com.mujtaba0323.medibook"
+    }
+  }
+}

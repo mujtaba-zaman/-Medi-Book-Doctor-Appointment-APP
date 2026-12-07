@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#eff1f3",
+              "inverse-primary": "#b3c5ff",
+              "on-primary-fixed-variant": "#003fa4",
+              "on-background": "#191c1e",
+              "surface-dim": "#d8dadc",
+              "tertiary": "#9e3d00",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#414754",
+              "tertiary-container": "#c64f00",
+              "on-secondary-container": "#54647a",
+              "surface-variant": "#e0e3e5",
+              "outline": "#717786",
+              "secondary": "#505f76",
+              "secondary-fixed-dim": "#b7c8e1",
+              "surface-container-low": "#f2f4f6",
+              "secondary-container": "#d0e1fb",
+              "on-error-container": "#93000a",
+              "primary-container": "#156aff",
+              "surface": "#f7f9fb",
+              "background": "#f7f9fb",
+              "surface-container": "#eceef0",
+              "on-primary-fixed": "#001849",
+              "primary-fixed": "#dae1ff",
+              "on-secondary-fixed": "#0b1c30",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#b3c5ff",
+              "inverse-surface": "#2d3133",
+              "tertiary-fixed-dim": "#ffb695",
+              "on-surface": "#191c1e",
+              "on-secondary-fixed-variant": "#38485d",
+              "on-primary-container": "#fefcff",
+              "surface-bright": "#f7f9fb",
+              "on-tertiary-fixed": "#351000",
+              "primary": "#0052d1",
+              "outline-variant": "#c1c6d7",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "on-primary": "#ffffff",
+              "surface-tint": "#0054d6",
+              "on-tertiary-container": "#fffbff",
+              "error-container": "#ffdad6",
+              "secondary-fixed": "#d3e4fe",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed": "#ffdbcc"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+            font-family: 'Inter', sans-serif;
+            color: #191c1e;
+        }
+        .text-headline {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface min-h-screen">
+<!-- Header Section -->
+<header class="pt-12 pb-6 px-8 md:px-24">
+<div class="max-w-6xl mx-auto flex justify-between items-end">
+<div>
+<p class="text-label text-on-surface-variant font-medium tracking-wide mb-1" style="">MediBook</p>
+<h1 class="text-headline text-4xl font-extrabold tracking-tight text-on-surface" style="">Dashboard</h1>
+</div>
+<div class="hidden md:block">
+<div class="flex items-center gap-4 bg-surface-container-lowest px-4 py-2 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_today" style="">calendar_today</span>
+<span class="text-sm font-semibold text-on-surface-variant" style="">October 24, 2023</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-8 md:px-24 pb-32">
+<div class="max-w-6xl mx-auto">
+<!-- Asymmetric Bento Grid for 3 Key Metrics -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Primary Metric: Total Doctors -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 transition-all hover:shadow-[0_4px_30px_rgba(0,82,209,0.06)] border border-outline-variant/10">
+<div class="flex flex-col h-full justify-between">
+<div class="flex justify-between items-start">
+<div class="p-3 rounded-full bg-primary-fixed text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="medical_services" style="">medical_services</span>
+</div>
+<span class="text-label text-xs font-bold text-primary tracking-widest bg-primary/5 px-3 py-1 rounded-full" style="">ACTIVE STAFF</span>
+</div>
+<div class="mt-12">
+<p class="text-6xl font-extrabold text-headline text-on-surface leading-none" style="">42</p>
+<h3 class="text-xl font-semibold text-on-surface-variant mt-2" style="">Total Doctors</h3>
+<p class="text-sm text-secondary mt-4 max-w-xs" style="">A comprehensive directory of specialized healthcare providers currently active in the sanctuary.</p>
+</div>
+</div>
+</div>
+<!-- Vertical Stack for Patients and Appointments -->
+<div class="md:col-span-4 flex flex-col gap-6">
+<!-- Metric: Total Patients -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:shadow-[0_4px_30px_rgba(0,82,209,0.06)] border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-4">
+<div class="p-2 rounded-full bg-secondary-fixed text-secondary">
+<span class="material-symbols-outlined" data-icon="group" style="">group</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant tracking-wider" style="">POPULATION</span>
+</div>
+<p class="text-4xl font-extrabold text-headline text-on-surface" style="">1,284</p>
+<h3 class="text-lg font-semibold text-on-surface-variant" style="">Total Patients</h3>
+</div>
+<!-- Metric: Total Appointments -->
+<div class="bg-surface-container-lowest rounded-xl p-6 transition-all hover:shadow-[0_4px_30px_rgba(0,82,209,0.06)] border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-4">
+<div class="p-2 rounded-full bg-primary-fixed text-primary">
+<span class="material-symbols-outlined" data-icon="event_available" style="">event_available</span>
+</div>
+<span class="text-xs font-bold text-on-surface-variant tracking-wider" style="">SCHEDULED</span>
+</div>
+<p class="text-4xl font-extrabold text-headline text-on-surface" style="">312</p>
+<h3 class="text-lg font-semibold text-on-surface-variant" style="">Total Appointments</h3>
+</div>
+</div>
+</div>
+<!-- Visual Breathing Room -->
+<div class="mt-12 py-12 flex justify-center opacity-30">
+<div class="w-1 h-1 rounded-full bg-outline mx-2"></div>
+<div class="w-1 h-1 rounded-full bg-outline mx-2"></div>
+<div class="w-1 h-1 rounded-full bg-outline mx-2"></div>
+</div>
+</div>
+</main>
+<!-- Shared Navigation Shell -->
+<nav class="fixed bottom-0 left-0 right-0 flex justify-around items-center px-6 py-4 max-w-lg mx-auto mb-4 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,123,255,0.04)] font-['Manrope'] antialiased tracking-tight z-50">
+<!-- Active Tab: Dashboard -->
+<a class="flex flex-col items-center justify-center bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-200 rounded-full px-5 py-1.5 transition-all duration-300 active:scale-95" href="#" style="">
+<span class="material-symbols-outlined" data-icon="dashboard" style="font-variation-settings: &quot;FILL&quot; 1;">dashboard</span>
+<span class="text-[10px] font-bold mt-0.5" style="">Dashboard</span>
+</a>
+<!-- Inactive Tab: Users -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full px-5 py-1.5 active:scale-95" href="#" style="">
+<span class="material-symbols-outlined" data-icon="group" style="">group</span>
+<span class="text-[10px] font-bold mt-0.5" style="">Users</span>
+</a>
+<!-- Inactive Tab: Profile -->
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 opacity-70 hover:opacity-100 transition-opacity hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full px-5 py-1.5 active:scale-95" href="#" style="">
+<span class="material-symbols-outlined" data-icon="person" style="">person</span>
+<span class="text-[10px] font-bold mt-0.5" style="">Profile</span>
+</a>
+</nav>
+</body></html>

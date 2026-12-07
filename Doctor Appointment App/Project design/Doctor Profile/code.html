@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MediBook - Doctor Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#ffdbcc",
+              "tertiary": "#9e3d00",
+              "surface-container": "#eceef0",
+              "outline-variant": "#c1c6d7",
+              "on-tertiary-fixed": "#351000",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "inverse-primary": "#b3c5ff",
+              "secondary-fixed": "#d3e4fe",
+              "on-surface": "#191c1e",
+              "on-secondary": "#ffffff",
+              "inverse-surface": "#2d3133",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#414754",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#38485d",
+              "secondary-container": "#d0e1fb",
+              "tertiary-container": "#c64f00",
+              "on-primary-container": "#fefcff",
+              "surface-container-low": "#f2f4f6",
+              "error": "#ba1a1a",
+              "on-secondary-container": "#54647a",
+              "surface-tint": "#0054d6",
+              "secondary": "#505f76",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "primary": "#0052d1",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-container": "#156aff",
+              "on-secondary-fixed": "#0b1c30",
+              "primary-fixed-dim": "#b3c5ff",
+              "tertiary-fixed-dim": "#ffb695",
+              "secondary-fixed-dim": "#b7c8e1",
+              "on-error-container": "#93000a",
+              "outline": "#717786",
+              "surface-dim": "#d8dadc",
+              "on-primary-fixed-variant": "#003fa4",
+              "inverse-on-surface": "#eff1f3",
+              "on-tertiary-container": "#fffbff",
+              "surface": "#f7f9fb",
+              "surface-container-high": "#e6e8ea",
+              "on-background": "#191c1e",
+              "primary-fixed": "#dae1ff",
+              "surface-variant": "#e0e3e5",
+              "background": "#f7f9fb",
+              "on-primary-fixed": "#001849"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#f7f9fb] dark:bg-slate-900 z-50">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#0052d1] dark:text-blue-400" data-icon="medical_services">medical_services</span>
+<h1 class="font-['Manrope'] font-bold text-xl tracking-tight text-[#0052d1] dark:text-blue-400">MediBook</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-12">
+<div class="w-full max-w-md flex flex-col items-center space-y-10">
+<!-- Avatar Section -->
+<div class="relative">
+<div class="w-32 h-32 rounded-full bg-surface-container-highest flex items-center justify-center shadow-[0_-8px_30px_rgb(0,0,0,0.02)] overflow-hidden">
+<span class="material-symbols-outlined text-outline text-7xl select-none" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div class="absolute bottom-0 right-0 p-2 bg-primary rounded-full border-4 border-surface shadow-lg">
+<span class="material-symbols-outlined text-on-primary text-sm" data-icon="camera_alt">camera_alt</span>
+</div>
+</div>
+<!-- Identity Section -->
+<div class="text-center space-y-2">
+<h2 class="font-headline font-extrabold text-3xl tracking-tight text-on-surface">Dr. Ahmed Khan</h2>
+<p class="font-body text-on-surface-variant text-lg">ahmed.khan@medibook.com</p>
+<div class="pt-4 flex justify-center gap-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-xs font-semibold uppercase tracking-wider">Dermatologist</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold uppercase tracking-wider">Verified</span>
+</div>
+</div>
+<!-- Action Cluster -->
+<div class="w-full space-y-4">
+<button class="w-full bg-primary text-on-primary font-semibold py-4 rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+                    Edit Profile
+                </button>
+<button class="w-full bg-surface-container-low text-on-surface-variant font-semibold py-4 rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-transform hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Logout
+                </button>
+</div>
+<!-- Consolidated Information Card -->
+<div class="w-full bg-white rounded-3xl p-6 shadow-[0_4px_24px_rgba(0,0,0,0.06)] space-y-6">
+<div class="grid grid-cols-2 gap-x-4 gap-y-6">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-label font-bold text-outline uppercase tracking-[0.15em]">Experience</span>
+<span class="text-lg font-headline font-bold text-on-surface">12 Years</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-label font-bold text-outline uppercase tracking-[0.15em]">Patients</span>
+<span class="text-lg font-headline font-bold text-on-surface">1.2k+</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-label font-bold text-outline uppercase tracking-[0.15em]">Age</span>
+<span class="text-lg font-headline font-bold text-on-surface">56</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-[10px] font-label font-bold text-outline uppercase tracking-[0.15em]">Phone</span>
+<span class="text-md font-headline font-bold text-on-surface whitespace-nowrap">0321-8582-782</span>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container flex flex-col gap-1">
+<span class="text-[10px] font-label font-bold text-outline uppercase tracking-[0.15em]">Address</span>
+<span class="text-md font-headline font-bold text-on-surface">Gulistan-e-Johar, Karachi</span>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-8 pb-8 pt-4 dark:bg-slate-900 z-50 rounded-t-[32px] shadow-[0_-8px_30px_0_rgba(0,0,0,0.08)] bg-white">
+<!-- Appointments Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:opacity-80 transition-opacity active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_today">calendar_today</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Appointments</span>
+</a>
+<!-- Profile Tab (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#dae1ff] dark:bg-blue-900/30 text-[#0052d1] dark:text-blue-200 rounded-full px-6 py-2 hover:opacity-80 transition-opacity active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+<!-- Bottom spacer for navbar clearance -->
+<div class="h-32"></div>
+</body></html>

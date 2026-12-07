@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MediBook - Book Appointment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007BFF",
+              "on-primary": "#ffffff",
+              "secondary": "#505f76",
+              "on-secondary": "#ffffff",
+              "surface": "#f7f9fb",
+              "on-surface": "#191c1e",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "surface-container": "#eceef0",
+              "surface-container-high": "#e6e8ea",
+              "surface-container-highest": "#e0e3e5",
+              "on-surface-variant": "#414754",
+              "outline-variant": "#c1c6d7",
+              "primary-container": "#e0f0ff",
+              "on-primary-container": "#001d3d",
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {
+              "DEFAULT": "4px",
+              "lg": "8px",
+              "xl": "12px",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        body {
+            min-height: 100dvh;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-white border-b border-surface-container">
+<div class="flex justify-between items-center px-6 h-16 max-w-2xl mx-auto">
+<button class="material-symbols-outlined text-on-surface-variant active:scale-95 duration-200" data-icon="arrow_back">arrow_back</button>
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="notifications" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-44 px-6 max-w-2xl mx-auto min-h-screen">
+<!-- Doctor Profile Card -->
+<section class="mb-8">
+<div class="bg-surface-container-lowest rounded-xl p-5 flex items-center gap-5 shadow-sm border border-surface-container">
+<div class="relative w-20 h-20 shrink-0">
+<img alt="Dr. Ahmed Khan" class="w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX5xfWoA6olIHqY0_rrueg-5QGLAjaJKOFk5U1DWg-NxsD1BHN_8V1gJ1MOmENmpk67o_-a2r9yi3iGAGSUNkelph2QRkZjU-anfKRN_UyPEy6vjJ4jIdG59jamREoHyoxxoXcqaQsP8b68i1jONn9Tn1H8oJaxPAqMIvm9f4v0x5Ifode41M3JPeKeYawSDI-v1XbuwSa4u1fZ8MTzuFVP_l2BcpG7cp0kaz7uIgoWgLKkruKHnWb7YttwbcbetTk2smpzI5moVw"/>
+<div class="absolute -bottom-1 -right-1 bg-primary text-on-primary p-1 rounded-full flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-1">
+<h1 class="font-headline font-bold text-xl text-on-surface tracking-tight">Dr. Ahmed Khan</h1>
+<p class="text-on-surface-variant text-sm font-medium">Cardiologist</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-base" data-icon="medical_services">medical_services</span>
+<span class="text-xs font-semibold">12 years experience</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Interface -->
+<section class="space-y-8">
+<!-- Date Selection -->
+<div>
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline font-bold text-base">Select Date</h2>
+<span class="text-primary font-bold text-sm">October 2024</span>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-1">
+<!-- Date Pill Active -->
+<div class="flex flex-col items-center justify-center min-w-[64px] h-20 rounded-xl bg-primary text-on-primary shadow-sm shrink-0">
+<span class="text-[10px] font-bold uppercase opacity-80">Mon</span>
+<span class="text-lg font-bold">14</span>
+</div>
+<!-- Date Pill Inactive -->
+<div class="flex flex-col items-center justify-center min-w-[64px] h-20 rounded-xl bg-surface-container-lowest text-on-surface border border-surface-container shrink-0">
+<span class="text-[10px] font-bold uppercase text-on-surface-variant">Tue</span>
+<span class="text-lg font-bold">15</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[64px] h-20 rounded-xl bg-surface-container-lowest text-on-surface border border-surface-container shrink-0">
+<span class="text-[10px] font-bold uppercase text-on-surface-variant">Wed</span>
+<span class="text-lg font-bold">16</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[64px] h-20 rounded-xl bg-surface-container-lowest text-on-surface border border-surface-container shrink-0">
+<span class="text-[10px] font-bold uppercase text-on-surface-variant">Thu</span>
+<span class="text-lg font-bold">17</span>
+</div>
+</div>
+</div>
+<!-- Time Selection -->
+<div>
+<h2 class="font-headline font-bold text-base mb-4">Available Slots</h2>
+<div class="grid grid-cols-3 gap-2">
+<button class="py-3 rounded-lg font-semibold text-xs border border-surface-container bg-surface-container-lowest">09:00 AM</button>
+<button class="py-3 rounded-lg font-semibold text-xs bg-primary-container text-primary border border-primary/20">10:30 AM</button>
+<button class="py-3 rounded-lg font-semibold text-xs border border-surface-container bg-surface-container-lowest">11:00 AM</button>
+<button class="py-3 rounded-lg font-semibold text-xs border border-surface-container bg-surface-container-lowest">01:30 PM</button>
+<button class="py-3 rounded-lg font-semibold text-xs border border-surface-container bg-surface-container-lowest">03:00 PM</button>
+<button class="py-3 rounded-lg font-semibold text-xs border border-surface-container bg-surface-container-lowest">04:30 PM</button>
+</div>
+</div>
+<!-- Consultation Type -->
+<div>
+<h2 class="font-headline font-bold text-base mb-4">Consultation Type</h2>
+<div class="flex gap-3">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="hidden peer" name="type" type="radio"/>
+<div class="p-4 rounded-xl bg-white border border-surface-container peer-checked:border-primary peer-checked:bg-primary/5 transition-all flex flex-col items-center text-center">
+<span class="material-symbols-outlined mb-2 text-primary" data-icon="location_on">location_on</span>
+<span class="text-xs font-bold">In Clinic</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="hidden peer" name="type" type="radio"/>
+<div class="p-4 rounded-xl bg-white border border-surface-container peer-checked:border-primary peer-checked:bg-primary/5 transition-all flex flex-col items-center text-center">
+<span class="material-symbols-outlined mb-2 text-secondary" data-icon="upload_file">upload_file</span>
+<span class="text-xs font-bold">Upload Report</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation and Action -->
+<div class="fixed bottom-0 w-full z-50">
+<!-- Action Button -->
+<div class="bg-white border-t border-surface-container p-4">
+<div class="max-w-2xl mx-auto flex items-center justify-between gap-4">
+<div class="hidden sm:block">
+<p class="text-on-surface-variant text-[10px] font-bold uppercase tracking-wider">Fee</p>
+<p class="text-xl font-headline font-extrabold text-on-surface">$120.00</p>
+</div>
+<button class="flex-1 bg-primary text-on-primary py-4 px-6 rounded-lg font-bold text-base shadow-sm active:scale-[0.98] transition-all">
+                Confirm Appointment
+            </button>
+</div>
+</div>
+<!-- Bottom Nav -->
+<nav class="bg-white border-t border-surface-container pb-safe">
+<div class="max-w-2xl mx-auto flex justify-around items-center h-14">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="calendar_month" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="text-[10px] font-bold">Appointments</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+</nav>
+</div>
+</body></html>
